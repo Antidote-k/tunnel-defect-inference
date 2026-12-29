@@ -1,0 +1,14 @@
+# Python dependencies for both CV inference and the experimental TDDNet pipeline.
+# CPU-only environments can pre-install torch + torchvision from:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+flask>=2.3.0,<4
+numpy>=1.26,<3
+pillow>=10.0.0
+tqdm>=4.65.0
+pyyaml>=6.0
+requests>=2.31.0
+torch>=2.2
+torchvision>=0.17
+# YOLOv8n backend; pulls opencv-python. Do not mix with opencv-python-headless.
+# Licensed under AGPL-3.0 (or commercial license from Ultralytics).
+ultralytics>=8.1.0

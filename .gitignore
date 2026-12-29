@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Model weights and bundles (distributed via GitHub Releases)
+weights-TDDNet/
+weights-TLCNet/
+cv_detector/weights/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+weights-bundle.zip
+weights-*.zip
+cv-weights*.zip
+
+# Datasets and competition private materials (do NOT publish)
+病害训练集+正常状态/
+病害训练集+正常状态.zip
+项目书.docx
+软著申报包/
+*.docx
+
+# Runtime outputs and logs
+outputs/
+*.log
+webapp/server.log
+webapp/uploads/*
+!webapp/uploads/.gitkeep
+verify_*.png
+webapp/verify_*.png
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+*.local.json
+.workbuddy/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
